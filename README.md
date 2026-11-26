@@ -2,7 +2,7 @@
 
 I'm a **Python Software Engineer**.
 
-Here is my environment setup and technical stack:
+Here is my development setup:
  - 🐧 **OS**: [Xubuntu 24.04](https://github.com/xubuntu)
  - 🖥️ **Terminal**: ⚡ [Tilix](https://github.com/gnunn1/tilix), 🐚 [Oh My Zsh](https://github.com/ohmyzsh/ohmyzsh)
  - 📝 **Code Editors**: 🇻 [Vim](https://github.com/vim/vim), 🧑‍💻 [VS Code](https://github.com/microsoft/vscode)
